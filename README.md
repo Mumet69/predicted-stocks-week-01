@@ -4,6 +4,8 @@
 
 # Harborview Steady Momentum
 
+Entry for the [predicted-stocks-week-01 bounty on make.fun](https://make.fun/bounty/predicted-stocks-week-01).
+
 A deliberately boring paper-trading bot for US equities on
 [predicted.gg](https://predicted.gg), built for the
 `predicted-stocks-week-01` competition: five NYSE sessions
